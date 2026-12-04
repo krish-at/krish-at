@@ -3,7 +3,19 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 <em>✏️ I've spent the last year representing 68,000 students at the board level, and helping pass a policy that gave 12,000+ of them free transit. I'm a first-year student in Western University's combined Engineering & Ivey HBA/BESc program, and I'm drawn to the space where technical thinking accelerates real-world impact. That's shown up in a few different rooms:
+
+As Student Trustee for the Waterloo Region District School Board, I advocated a transit-access policy through to a 99% council vote, after 20+ hours a week of research and stakeholder conversations.
+
+As Warrant Officer Second Class with 530 HAVOC Air Cadet Squadron, I mentor 100+ cadets and helped rebuild our band program from the ground up over five years.
+
+As a developer on Snow & Mow, a youth employment platform, I've helped ship features now used by 100+ active users.
+
+I'm currently building skills in Python, WebDev, Backend, CAD (Solidworks), and business fundamentals, with an eye toward engineering, product, and civic-impact work. Always happy to connect with people working on policy, engineering, or student leadership. 
+
+
+
+Feel free to reach out at ktrive6@uwo.ca.</em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
