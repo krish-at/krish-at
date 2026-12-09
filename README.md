@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ I've spent the last year representing 68,000 students at the board level, and helping pass a policy that gave 12,000+ of them free transit. I'm a first-year student in Western University's combined Engineering & Ivey HBA/BESc program, and I'm drawn to the space where technical thinking accelerates real-world impact. That's shown up in a few different rooms:
+I've spent the last year representing 68,000 students at the board level, and helping pass a policy that gave 12,000+ of them free transit. I'm a first-year student in Western University's combined Engineering & Ivey HBA/BESc program, and I'm drawn to the space where technical thinking accelerates real-world impact. That's shown up in a few different rooms:
 
 As Student Trustee for the Waterloo Region District School Board, I advocated a transit-access policy through to a 99% council vote, after 20+ hours a week of research and stakeholder conversations.
 
